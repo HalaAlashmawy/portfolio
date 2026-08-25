@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hala Esam Alashmawy | Data Analyst Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #f8fafc;
+            --text-color: #1e293b;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--card-bg);
+            padding: 2.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            margin: 0;
+            color: var(--primary-color);
+            font-size: 2.2rem;
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            color: #64748b;
+            margin-top: 0.5rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .section {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .section h2 {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+            color: var(--primary-color);
+        }
+
+        ul {
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .cert-badge {
+            background-color: #e0e7ff;
+            color: #3730a3;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-left: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Hala Esam Alashmawy</h1>
+        <p class="subtitle">Data Analyst | SQL, Python, Excel & Statistical Analysis</p>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <h2>About Me</h2>
+            <p>Driven Data Analyst with a solid background in Commerce (Economics & Public Finance) from Monufia University. Skilled in transforming raw data into actionable business insights through structured data manipulation, statistical analysis, and query optimization.</p>
+        </div>
+
+        <div class="section">
+            <h2>Certifications & Credentials</h2>
+            <ul>
+                <li><strong>Introduction to Python</strong> — DataCamp <span class="cert-badge">Verified</span></li>
+                <li><strong>SQL Skill Track:</strong> Introduction to SQL, Intermediate SQL, Joining Data in SQL, and Data Manipulation in SQL — DataCamp <span class="cert-badge">Verified</span></li>
+                <li><strong>Statistical Analysis Specialist (IBM SPSS)</strong> <span class="cert-badge">Verified</span></li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Technical & Analytical Stack</h2>
+            <ul>
+                <li><strong>SQL:</strong> Proficient in SQL querying across data manipulation, multi-table joins, subqueries, aggregations, and filtering.</li>
+                <li><strong>Python:</strong> Solid foundation in Python programming for data analysis workflows.</li>
+                <li><strong>Statistical Analysis & SPSS:</strong> Skilled in IBM SPSS for hypothesis testing, data distributions, and statistical modeling.</li>
+                <li><strong>Microsoft Excel:</strong> Advanced Pivot Tables, Calculated Fields, Complex Formulas, Data Cleansing, and Validation.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Featured Project: Bike Sales Optimization Case Study</h2>
+            <p><strong>The Problem:</strong> An e-commerce business experienced high customer acquisition costs and fragmented advertising spend without targeted marketing.</p>
+            <p><strong>What I Did:</strong></p>
+            <ul>
+                <li>Applied Row-Level Profit Engineering using calculated fields to avoid Pivot Table errors.</li>
+                <li>Cleaned the product catalog by separating attributes from core product names.</li>
+                <li>Binned continuous customer ages into 4 distinct tiers (Teens, Young Adults, Adults, Seniors).</li>
+            </ul>
+            <p><strong>Outcome & Recommendation:</strong> Analysis revealed that Young Adults (ages 25–34) generated the highest net profit margin.</p>
+        </div>
+    </div>
+
+    <!-- Coze Web SDK Integration -->
+    <script src="https://sf-cdn.coze.com/obj/unpkg-va/flow-platform/chat-app-sdk/1.2.0-beta.3/libs/oversea/index.js"></script>
+    <script>
+        new CozeWebSDK.WebChatClient({
+            config: {
+                bot_id: '7677962978268315653',
+            },
+            componentProps: {
+                title: "Hala's AI Assistant",
+            },
+            auth: {
+                type: 'token',
+                token: 'pat_rHFDKXEHkbHsloJ9D0yWf3Rc1F9IHtofNxFpAthejPe1JJqNYNAEBJoY7Lqfw18u',
+                onRefreshToken: function () {
+                    return 'pat_rHFDKXEHkbHsloJ9D0yWf3Rc1F9IHtofNxFpAthejPe1JJqNYNAEBJoY7Lqfw18u';
+                }
+            }
+        });
+    </script>
+</body>
+</html>
+
+            
+                      
