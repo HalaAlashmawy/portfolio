@@ -134,6 +134,13 @@
             },
             componentProps: {
                 title: "Hala's AI Assistant",
+            },
+            auth: {
+                type: 'token',
+                token: 'pat_G7UWC2k7KPBqyS64Hjl21k6ORKfXXaULXAcOBa7MEjxHlND0S5n9J33aiuYdFqaI',
+                onRefreshToken: function () {
+                    return 'pat_G7UWC2k7KPBqyS64Hjl21k6ORKfXXaULXAcOBa7MEjxHlND0S5n9J33aiuYdFqaI';
+                }
             }
         });
     </script>
